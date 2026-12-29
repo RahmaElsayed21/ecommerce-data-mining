@@ -2,7 +2,7 @@
 
 Data mining on a scraped e-commerce product catalogue: cleaning, exploratory analysis, anomaly detection, then classification and a small prediction function.
 
-Course project for Data Mining Analytics. The notebook header in this copy lists the two students who worked on it.
+The question behind it: what drives pricing and discounts across a scraped catalogue, and can a listing's own details predict whether a product carries a discount. The modelling pipeline was built jointly with a teammate.
 
 ## Dataset
 
@@ -44,7 +44,6 @@ XGBoost was picked as the best model by ROC-AUC. It misclassified 20 of the 124 
 
 - The dataset is small. After outlier removal there are 617 rows in total, split into 493 for training and 124 for testing, so a single percentage point of accuracy is one or two products. Treat the ranking of the models as a signal, not a settled result.
 - The anomaly models are unsupervised and unlabelled, so their output is a count of flagged rows, not a validated hit rate.
-- The notebook also contains a "model selection" markdown block written for a generic regression task; the actual work in the cells is the classification described above.
 
 ## Tools
 
